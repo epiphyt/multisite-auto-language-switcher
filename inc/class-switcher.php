@@ -136,6 +136,10 @@ final class Switcher {
 			}
 			
 			if ( $permalink !== self::add_redirected_parameter( $current_permalink ) ) {
+				$host = (string) \wp_parse_url( $permalink, \PHP_URL_HOST );
+				
+				// WordPress only allows the host of the current and the main site
+				\add_filter( 'allowed_redirect_hosts', static fn( array $hosts ): array => \array_merge( $hosts, [ $host ] ) );
 				\wp_safe_redirect( $permalink );
 				exit;
 			}
