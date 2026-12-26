@@ -60,6 +60,7 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 
 = 1.1.4 =
 * Fixed: Visitors were redirected to the login page instead of the translation if it is on a different (sub)domain
+* Security: The description of a site is now sanitized in the language switcher, which allowed injecting scripts into other sites of the network
 
 = 1.1.3 =
 * Added: Note for screen readers that the documentation link opens in a new tab
