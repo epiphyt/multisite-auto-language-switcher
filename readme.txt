@@ -2,8 +2,8 @@
 Contributors: epiphyt, kittmedia
 Tags: multisite, switcher language, preferred, automatic
 Requires at least: 6.1
-Stable tag: 1.1.3
-Tested up to: 7.1
+Stable tag: 1.1.4
+Tested up to: 7.2
 Requires PHP: 7.4
 License: GPL2
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -59,8 +59,8 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 == Changelog ==
 
 = 1.1.4 =
-* Fixed: Visitors were redirected to the login page instead of the translation if it is on a different (sub)domain
 * Security: The description of a site is now sanitized in the language switcher, which allowed injecting scripts into other sites of the network
+* Fixed: Visitors were redirected to the login page instead of the translation if it is on a different (sub)domain
 
 = 1.1.3 =
 * Added: Note for screen readers that the documentation link opens in a new tab
